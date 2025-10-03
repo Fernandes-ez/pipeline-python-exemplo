@@ -19,4 +19,4 @@ atividade-git-pipeline/
 ├── requirements.txt      # Dependências do projeto
 └── README.md             # Documentação
 
-````
+````-
